@@ -9,7 +9,7 @@ png_path = os.path.join(out_dir, "nimbo_numba_whon_arcade.png")
 
 # Use absolute paths for fonts and images
 font_dir = "/root/Nimbo-Numba-Whon/assets/fonts"
-img_powerstance = "/root/.hermes/profiles/nimbo/cache/scratch/nimbo_smelter_power_stance.png"
+img_powerstance = "/root/.hermes/profiles/nimbo/cache/scratch/nimbo_card_portrait.png"
 img_face = "/root/.hermes/profiles/nimbo/cache/scratch/nimbo_throat_sealed_test2.png"
 
 html_content = f"""<!DOCTYPE html>
@@ -174,7 +174,7 @@ body {{
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: center 20%;
 }}
 
 .fighter-badge {{
